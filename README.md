@@ -23,6 +23,24 @@ A B2B catalogue for a workplace-supply company in Bengaluru, built around quotes
 
 ---
 
+## World Wide Astro Consultant
+
+A lead-generation website for **Prashantbhai Shastriji**, a Vedic pandit in Bengaluru (practising since 1996) — turning a word-of-mouth service into a bookable one.
+
+**Live:** [worldwideastro.com](https://worldwideastro.com)
+
+![World Wide Astro](docs/worldwideastro.jpg)
+
+**What I delivered**
+- A warm, trust-first design and voice ("Your family's priest, for every auspicious beginning") that fits a traditional service.
+- A **WhatsApp-first enquiry flow** — the form opens WhatsApp with the message pre-filled, matching how the audience actually books.
+- **Local SEO built in** — service-area pages (Bengaluru + neighbourhoods), language targeting (Gujarati / Hindi), and an **NRI families** section (USA / UK / UAE) for the diaspora.
+- Policies, cookie consent, and a clean mobile build.
+
+*(Credited on the site: "Managed & developed by TapCards LLC.")*
+
+---
+
 ## SP Herba World
 
 A D2C herbal-wellness brand I took from **label/packaging design → store → Meta shop → marketplace listings**. Full write-up in its own repo.
