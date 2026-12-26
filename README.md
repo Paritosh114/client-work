@@ -17,7 +17,7 @@ A B2B catalogue for a workplace-supply company in Bengaluru, built around quotes
 ![Freshnik home page](docs/freshnik.jpg)
 
 **What I delivered**
-- A catalogue of **474 products in five divisions**, from housekeeping to office supplies.
+- A catalogue of **474 products** in housekeeping, stationery and eco supplies, with packaging and white goods open for enquiries.
 - A **request-a-quote flow**: buyers collect items in a quote list and send one enquiry.
 - No checkout and no payment step.
 
